@@ -1,3 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Все пользовательские строки храним тут. По методичке нельзя
+     писать текст прямо в коде (мимо ресурсов) — обращаемся через
+     stringResource(R.string.…) или ctx.getString(R.string.…). -->
 <resources>
-    <string name="app_name">mobdev</string>
+    <string name="app_name">Контакты</string>
+
+    <!-- Экран разрешения -->
+    <string name="permission_needed">Чтобы показать контакты, приложению нужен доступ к адресной книге.</string>
+    <string name="permission_rationale">Без разрешения мы не можем прочитать список контактов. Пожалуйста, разрешите доступ.</string>
+    <string name="permission_grant">Разрешить доступ</string>
+
+    <!-- Экран списка -->
+    <string name="contacts_empty">В адресной книге пока нет контактов.</string>
+    <string name="contact_no_name">Без имени</string>
+
+    <!-- Экран деталей. %1$s — placeholder для подстановки значения -->
+    <string name="details_phone">Телефон: %1$s</string>
+    <string name="details_email">Email: %1$s</string>
+    <string name="dash">—</string>
+    <string name="back">Назад</string>
 </resources>
